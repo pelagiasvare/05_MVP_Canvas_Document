@@ -1,4 +1,4 @@
-# Project 5: MVP Canvas Document
+﻿# Project 5: MVP Canvas Document
 
 **Type:** Formative (Practice)
 
@@ -14,23 +14,23 @@ Complete a one-page MVP Canvas defining your capstone project idea.
 
 ## Requirements
 
-- [ ] Problem: Specific pain point your app solves
-- [ ] Target User: Who experiences this problem
-- [ ] Solution: What your app does
-- [ ] AI Feature: What AI capability powers it
-- [ ] Unique Value Proposition: Why yours is better
-- [ ] Key Metrics: How you measure success
-- [ ] Competitors: 3 alternatives and their weaknesses
-- [ ] MVP Scope (IN): Features in version 1
-- [ ] Future Scope (OUT): Features for later
+- [x] Problem: Specific pain point your app solves
+- [x] Target User: Who experiences this problem
+- [x] Solution: What your app does
+- [x] AI Feature: What AI capability powers it
+- [x] Unique Value Proposition: Why yours is better
+- [x] Key Metrics: How you measure success
+- [x] Competitors: 3 alternatives and their weaknesses
+- [x] MVP Scope (IN): Features in version 1
+- [x] Future Scope (OUT): Features for later
 
 ## Deliverables
 
-- [ ] MVP_CANVAS.md
+- [x] MVP_CANVAS.md
 
 ## Status
 
-- [ ] Not started
-- [ ] In progress
-- [ ] Complete
-- [ ] Pushed to GitHub
+- [x] Not started
+- [x] In progress
+- [x] Complete
+- [x] Pushed to GitHub
